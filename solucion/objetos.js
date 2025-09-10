@@ -1,5 +1,5 @@
 // Taller de Investigación sobre Objetos en JavaScript
-// Nombre del estudiante: [Tu nombre completo aquí]
+// Nombre del estudiante: María Paulina Foronda Flórez
 
 // Parte 1: El Mundo de los Objetos
 
@@ -7,43 +7,74 @@
 // 1. Define qué es un objeto literal en JavaScript.
 /**
  * Escribe tu explicación aquí:
- * Un objeto literal es...
+ * Es una forma sencilla y rápida de crear un objeto, dándole propiedades y valores, encerrados entre llaves.
  */
 
 // 2. Muestra la sintaxis básica para crear un objeto literal.
 // Escribe el código aquí
+const nombreObjeto = {
+  propie1: valor1,
+  propie2: valor2,
+  propie3: valor3
+};
+
 
 // 3. Crea un objeto literal llamado `computador` con 5 propiedades.
 // Escribe el código aquí
+const computador = {
+  marca: "Lenovo",
+  modelo: "Lenovo 3",
+  procesador: "Intel Core i5",
+  ram: "8GB",
+  almacenamiento: "512GB SSD"
+};
+
 
 
 // Muestra el objeto `computador` en la consola.
+console.log(computador);
 
 
 // Investigación #2: Objeto por Constructor
 // 1. Define qué es un objeto por constructor y su diferencia con el literal.
 /**
  * Escribe tu explicación aquí:
- * Un objeto por constructor es...
+ * Un objeto por constructor es: Es una función especial que se utiliza para crear objetos del mismo tipo y se invoca con la palabra new. En cambio, el literal se define usando llaves {} y contiene propiedades y valores en el mismo lugar.
  */
 
-// 2. Crea un objeto utilizando el constructor `new Object()` y asígnale las mismas propiedades del objeto `computador`.
-// Escribe el código aquí
+// Objeto literal original
+const computador = {
+  marca: "Lenovo",
+  procesador: "Intel Core i5",
+  ram: "8GB",
+  almacenamiento: "512GB SSD"
+};
 
-// Asigna las propiedades aquí
+// 2. Crear un objeto utilizando el constructor new Object()
+const computadorPorConstructor = new Object();
+
+// Asignar las propiedades del objeto computador
+computadorPorConstructor.marca = "Lenovo";
+computadorPorConstructor.procesador = "Intel Core i5";
+computadorPorConstructor.ram = "8GB";
+computadorPorConstructor.almacenamiento = "512GB SSD";
+
+// Mostrar el objeto en consola
+console.log(computadorPorConstructor);
 
 
-// Muestra el objeto `computadorPorConstructor` en la consola.
+// 3. Crear una función constructora llamada Producto
+function Producto(nombre, precio, categoria) {
+  this.nombre = nombre;
+  this.precio = precio;
+  this.categoria = categoria;
+}
 
+// Crear dos instancias de Producto
+const producto1 = new Producto("Laptop", 2500, "Tecnología");
+const producto2 = new Producto("Silla", 750, "Muebles");
 
-// 3. Crea una función constructora llamada `Producto` y crea dos instancias.
-// Escribe la función constructora aquí
+// Mostrar las instancias en la consola
+console.log("tipo 1 de Producto:", producto1);
+console.log("tipo 2 de Producto:", producto2);
 
-
-// Crea dos instancias de `Producto`
-// Escribe el código aquí
-
-
-// Muestra las instancias en la consola
-// console.log("Instancia 1 de Producto:", producto1);
-// console.log("Instancia 2 de Producto:", producto2);
